@@ -1,3 +1,8 @@
+# *IMPORTANT: This repository is no longer being actively maintained*
+
+- **Security Reports:** Disclosures and vulnerability reports are unmonitored and will not be addressed. 
+- **Maintenance:** No security patches or bug fixes will be released.
+
 # RHEAS  [![Build Status](https://travis-ci.org/nasa/RHEAS.svg?branch=master)](https://travis-ci.org/nasa/RHEAS)
 
 [![Join the chat at https://gitter.im/nasa/RHEAS](https://badges.gitter.im/nasa/RHEAS.svg)](https://gitter.im/nasa/RHEAS?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
